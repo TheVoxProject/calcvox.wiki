@@ -9,6 +9,7 @@ This is a mapping of key names to their corresponding values (e.g. to be passed 
 * Down arrow: D
 * Left arrow: L
 * Right arrow: R
+* s: Select
 
 ### Math-related keys:
 * The numbers are represented by their single-digit versions (e.g. one is 1, eight is 8, etc.).
@@ -20,6 +21,7 @@ This is a mapping of key names to their corresponding values (e.g. to be passed 
 * Multiply: *
 * Divide: /
 * Equals: =
+* To the power of: ^
 
 ### Variable keys:
 * Variable x: x
@@ -28,4 +30,6 @@ This is a mapping of key names to their corresponding values (e.g. to be passed 
 * PI: P
 
 ### Other keys:
+* All clear: a
+* Delete: d
 * Unassigned/not (currently) used: u
