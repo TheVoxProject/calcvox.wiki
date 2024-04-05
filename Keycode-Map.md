@@ -1,5 +1,5 @@
 ## Keycode Map
-This is a mapping of key names to their corresponding values (e.g. to be passed to the key_pressed() function). The goal is for these to be as easily digestible and readable as possible, and many of them are self-explanatory.
+This is a mapping of key names to their corresponding values, as returned by `keypad.getKey()`. These are defined in src/calcvox.h. The goal is for these to be as easily digestible and readable as possible, and many of them are self-explanatory. That said, due to limitations currently out of our control, we're limited to single-character key names, so some may be a tiny bit confusing at first glance.
 
 ### System keys:
 * Power: O
